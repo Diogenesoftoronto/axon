@@ -1,0 +1,3 @@
+# Railpack static-site config for the Altum documentation website.
+# Serves the pre-built static assets in website/ via Caddy on $PORT.
+root: website

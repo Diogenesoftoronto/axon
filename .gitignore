@@ -4,6 +4,10 @@ data/
 .env
 .envrc
 
+# devenv build artifacts (keep devenv.nix / devenv.lock tracked)
+/.devenv
+/.devenv.flake.nix
+
 # Notebook/cache artifacts
 __pycache__/
 __marimo__/
